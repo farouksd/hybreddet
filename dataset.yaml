@@ -1,0 +1,7 @@
+train: C:/Users/farouk/Desktop/drone project/.venv/scripts/trainingyolo/train
+val: C:/Users/farouk/Desktop/drone project/.venv/scripts/trainingyolo/val
+test: C:/Users/farouk/Desktop/drone project/.venv/scripts/trainingyolo/test
+
+
+nc: 20  
+names: ['golffield', 'Expressway-toll-station', 'vehicle', 'trainstation', 'chimney', 'storagetank', 'ship', 'harbor', 'airplane', 'groundtrackfield', 'tenniscourt', 'dam', 'basketballcourt', 'Expressway-Service-area', 'stadium', 'airport', 'baseballfield', 'bridge', 'windmill', 'overpass']
